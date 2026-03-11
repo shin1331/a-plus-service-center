@@ -1,0 +1,6 @@
+Flask
+Flask-Cors
+joblib
+scikit-learn==1.3.2
+pandas
+gunicorn==23.0.0
